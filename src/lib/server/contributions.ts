@@ -133,7 +133,10 @@ export async function applyValues(tx: Tx, actor: Actor, schoolId: string | null,
 export type SubmitMeta = { deviceHash: string; ipHash: string; files: StoredFile[] };
 
 export function payloadOf(input: ContributionInput) {
-  return Object.fromEntries(PAYLOAD_KEYS.map((k) => [k, input[k]]).filter(([, v]) => v != null && !(Array.isArray(v) && !v.length)));
+  const infra = Object.fromEntries(Object.entries(input.infrastructure ?? {}).filter(([, q]) => q != null));
+  return Object.fromEntries(
+    PAYLOAD_KEYS.map((k) => [k, k === "infrastructure" ? (Object.keys(infra).length ? infra : null) : input[k]]).filter(([, v]) => v != null && !(Array.isArray(v) && !v.length)),
+  );
 }
 
 /** Stores one contribution and routes it (review queue or consensus). Caller has checked the link and abuse rules. */

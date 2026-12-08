@@ -15,6 +15,18 @@ export const EXTRA_LABELS: Record<string, string> = {
   arreteNumber: "Arrêté n°",
   arreteDate: "Date de l'arrêté",
   infrastructure: "Infrastructures",
+  nature: "Nature",
+  agrement: "Statut",
+  arrondissementInferred: "Arrondissement déduit de la position",
+  status: "État de publication",
+  cycles: "Cycles",
+  lyceeSeries: "Lycée : séries",
+  source: "Source",
+  compte: "Compte",
+  departements: "Départements",
+  role: "Rôle",
+  active: "Actif",
+  expiresAt: "Expiration",
 };
 
 export function publishedValue(e: Etablissement | null, key: string): unknown {
@@ -60,10 +72,14 @@ export function show(key: string, v: unknown): string {
 
 export function differs(key: string, a: unknown, b: unknown): boolean {
   if (b == null || b === "" || (Array.isArray(b) && !b.length)) return false;
+  if (typeof b === "number" || typeof a === "number") return Number(a) !== Number(b);
   if (Array.isArray(a) || Array.isArray(b)) {
     const n = (x: unknown) => [...new Set(((x as unknown[]) ?? []).map((y) => normalizeText(y)))].sort().join("|");
     return n(a) !== n(b);
   }
-  if (typeof b === "object") return JSON.stringify(a ?? {}) !== JSON.stringify(b);
+  if (typeof b === "object") {
+    const x = (a ?? {}) as Record<string, unknown>;
+    return Object.entries(b as Record<string, unknown>).some(([k, v]) => v != null && v !== "" && x[k] !== v);
+  }
   return normalizeText(a) !== normalizeText(b);
 }

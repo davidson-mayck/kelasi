@@ -1,4 +1,4 @@
-import { FIELD_LABELS } from "@/lib/consensus";
+import { EXTRA_LABELS as FIELD_LABELS } from "@/lib/compare";
 
 type Entry = { id: number; at: Date; actorLabel: string; action: string; changes: unknown };
 
