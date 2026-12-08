@@ -30,11 +30,12 @@ export interface Position {
   lng: number;
   approx: boolean;
   /** "rue" : placée sur la rue ; "quartier" : au centre du quartier ou de l'arrondissement. */
-  precision?: "rue" | "quartier" | null;
+  precision?: "gps" | "rue" | "quartier" | "manual" | null;
   source?: string | null;
 }
 
 export interface Etablissement {
+  id?: string;
   slug: string;
   nom: string;
   sigle: string | null;
@@ -49,6 +50,8 @@ export interface Etablissement {
   adresse: string | null;
   telephones: string[];
   email: string | null;
+  horaires?: string | null;
+  arrete?: { numero: string | null; date: string | null } | null;
   niveaux: Niveau[];
   cycles: string;
   lycee: { niveaux: string | null; series: string[] } | null;

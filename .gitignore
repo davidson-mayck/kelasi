@@ -6,3 +6,7 @@ next-env.d.ts
 .env*
 .vercel
 __pycache__/
+!.env.example
+.data/
+test-results/
+playwright-report/
