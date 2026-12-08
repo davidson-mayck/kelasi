@@ -11,7 +11,8 @@ const opt = (max: number) =>
     .transform((v) => (v ? v : null));
 const optInt = (label: string) =>
   z
-    .union([z.number(), z.string(), z.null(), z.undefined()])
+    .union([z.number(), z.string(), z.null()])
+    .optional()
     .transform((v, ctx) => {
       if (v === null || v === undefined || v === "") return null;
       const n = typeof v === "number" ? v : Number(String(v).replace(/[\s  ]/g, ""));
