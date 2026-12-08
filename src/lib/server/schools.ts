@@ -133,7 +133,7 @@ function flatOf(r: SchoolRow | null) {
   } as Record<string, unknown>;
 }
 
-export type SaveOptions = { publish?: boolean; status?: SchoolRow["status"]; action?: string };
+export type SaveOptions = { publish?: boolean; status?: SchoolRow["status"]; action?: string; allowNewInfraTypes?: boolean };
 
 /**
  * Creates or updates a school with a partial or full input. Writes one audit entry with field-level
@@ -183,6 +183,7 @@ export async function saveSchool(tx: Tx, actor: Actor, id: string | null, input:
     for (const [label, qty] of Object.entries(input.infrastructure)) {
       let t = byLabel.get(label);
       if (!t) {
+        if (opts.allowNewInfraTypes === false) throw Object.assign(new Error("Seul un administrateur peut ajouter un type d'infrastructure."), { status: 403 });
         [t] = await tx.insert(schema.infrastructureTypes).values({ label }).onConflictDoNothing().returning();
         t ??= (await tx.select().from(schema.infrastructureTypes).where(eq(schema.infrastructureTypes.label, label)))[0];
         byLabel.set(label, t);
