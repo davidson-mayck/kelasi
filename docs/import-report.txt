@@ -1,0 +1,42 @@
+
+Import KELASI : data/raw_sheet.json + data/positions.csv
+  Établissements lus                 64
+  Créés / mis à jour / inchangés     64 / 0 / 0
+
+  Par statut :
+      Public                         8
+      Privé agréé                    40
+      Agrément en cours              15
+      Privé non agréé                0
+      Statut non renseigné           1
+
+  Positions :
+      Placés                         44 (rue : 18, quartier : 26)
+      Nouvelles positions enregistrées 44
+      Arrondissement déduit de la position 31
+
+  Sans position (20) :
+    - GROUPE SCOLAIRE REMO (10-110 Av Maréchal Lyautey)
+    - C S Saint Flavien (98 100 rue École)
+    - G S MAFLORENCE (En face du cimetière La Grâce)
+    - C S EXCELLENCE Plus (Case 27, cité CNSS)
+    - G S JEUNES SOYES FORTS (Av Don Bosco, Soprogi)
+    - C S PERE CONSTANTIN (Av du marché Massengo)
+    - Institut Saint Beni (186 av de l’Auberge, en face ex Télé Congo)
+    - GROUPE SCOLAIRE LES PRIMAS (08 rue Maternité)
+    - CS ROYAL SCHOOL (Av Bidounga, case Soprogie)
+    - CS JOSEPH BIKOKO (40 rue Monseigneur)
+    - GROUPE SCOLAIRE LES ETINCELLES (06 rue Elvis Mondjo)
+    - CS LE BERCEAU DES EITES (06 rue Malonga Ma-Whisky)
+    - INSTITUT HENRI LOPES (44 rue Ngagnia)
+    - COMPLEXE SCOLAIRE GUSTAVE FLAUBERT II (2-4 rue Léonard Ngambio, La Base ASECNA)
+    - COMPLEXE SCOLAIRE BILINGUE VENT NOUVEAU (98 rue Bakouele)
+    - FONDATION GUYLLAUME
+    - COMPLEXE SCOLAIRE LA FOI DU CŒUR (Arrêt école Massengo)
+    - COMPLEXE SCOLAIRE HEGUEL (18 rue Aboundzi, Soprogie Domaine)
+    - ECOLE PRIVEE GALILEE (144 avenue de la Mothe)
+    - COMPLEXE SCOLAIRE THALES DE MILET II (09 rue Léopold Okembi, Kombo Matan)
+
+  Valeurs illisibles (0) :
+
+  Incohérences (partie > total, affichées comme telles sur la fiche) : 0
