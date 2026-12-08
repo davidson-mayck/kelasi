@@ -1,0 +1,4404 @@
+{
+ "source": "Base_Donnees_Etablissements_Corrigee (Google Sheets)",
+ "etablissements": [
+  {
+   "slug": "lycee-d-enseignement-professionnel-agricole-amilcar-cabral-lepac",
+   "nom": "LYCÉE D’ENSEIGNEMENT PROFESSIONNEL AGRICOLE AMILCAR CABRAL (LEPAC)",
+   "sigle": "LEPAC",
+   "nature": "Public",
+   "agrement": "public",
+   "agrementDetail": null,
+   "conventionnement": null,
+   "departement": "Brazzaville",
+   "arrondissement": 8,
+   "adresse": "Arrondissement 8 - Quartier Nsangamani",
+   "telephones": [],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Seconde, Première, Terminale",
+    "series": [
+     "R1-Production Végétale",
+     "R3-Production et Santé Animales",
+     "R4-Machinisme Agricole",
+     "R6-Génie Rural",
+     "R7-Transformation Agroalimentaire"
+    ]
+   },
+   "college": null,
+   "source": "Fiche officielle de dénomination",
+   "eleves": {
+    "total": 981,
+    "filles": 285
+   },
+   "enseignants": {
+    "total": 87,
+    "femmes": 25
+   },
+   "administratif": {
+    "total": 40,
+    "femmes": 29
+   },
+   "capacite": null,
+   "infrastructures": {
+    "Salles de classe": 16,
+    "Blocs administratifs": 2,
+    "Réfectoires": 1,
+    "Ateliers": 7,
+    "Laboratoires / Informatique": 3,
+    "Bibliothèques": 1,
+    "Logements": 27,
+    "Chambres froides": 1,
+    "Dortoirs": 5,
+    "Poulaillers": 2,
+    "Bergeries": 1,
+    "Porcheries": 2,
+    "Forages": 1
+   },
+   "examens": {
+    "BAC Technique": [
+     {
+      "annee": "2021-2022",
+      "inscrits": 177,
+      "inscritesF": 38,
+      "admis": 125,
+      "admisesF": 25
+     },
+     {
+      "annee": "2022-2023",
+      "inscrits": 212,
+      "inscritesF": 60,
+      "admis": 117,
+      "admisesF": 37
+     },
+     {
+      "annee": "2023-2024",
+      "inscrits": 179,
+      "inscritesF": 57,
+      "admis": 121,
+      "admisesF": 35
+     },
+     {
+      "annee": "2024-2025",
+      "inscrits": 219,
+      "inscritesF": 76,
+      "admis": 131,
+      "admisesF": 45
+     },
+     {
+      "annee": "2025-2026",
+      "inscrits": 212,
+      "inscritesF": 69,
+      "admis": 115,
+      "admisesF": 36
+     }
+    ],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "lycee-d-enseignement-professionnel-alphonse-kintombo-de-mansimou-lepak",
+   "nom": "LYCÉE D’ENSEIGNEMENT PROFESSIONNEL ALPHONSE KINTOMBO DE MANSIMOU (LEPAK-M)",
+   "sigle": "LEPAK-M",
+   "nature": "Public",
+   "agrement": "public",
+   "agrementDetail": null,
+   "conventionnement": null,
+   "departement": "Brazzaville",
+   "arrondissement": 8,
+   "adresse": "Arrondissement 8 Madibou, Avenue des écoles",
+   "telephones": [],
+   "email": null,
+   "niveaux": [
+    "LET",
+    "CET"
+   ],
+   "cycles": "Lycée et Collège",
+   "lycee": {
+    "niveaux": "1re, 2e et 3e année Bac professionnel",
+    "series": [
+     "Menuiserie"
+    ]
+   },
+   "college": {
+    "niveaux": "1re et 2e année CMI (Collège Mixte Industriel) ; 1re et 2e année CET (Collège d’Enseignement Technique)",
+    "filieres": null
+   },
+   "source": "Fiche officielle de dénomination",
+   "eleves": {
+    "total": 343,
+    "filles": 58
+   },
+   "enseignants": {
+    "total": 31,
+    "femmes": 7
+   },
+   "administratif": {
+    "total": 27,
+    "femmes": 12
+   },
+   "capacite": null,
+   "infrastructures": {
+    "Salles de classe": 4,
+    "Blocs administratifs": 2,
+    "Réfectoires": 0,
+    "Ateliers": 1,
+    "Laboratoires / Informatique": 0,
+    "Bibliothèques": 0,
+    "Logements": 0,
+    "Chambres froides": 0,
+    "Dortoirs": 0,
+    "Poulaillers": 0,
+    "Bergeries": 0,
+    "Porcheries": 0,
+    "Forages": 0
+   },
+   "examens": {
+    "BAC Technique": [
+     {
+      "annee": "2021-2022",
+      "inscrits": 28,
+      "inscritesF": 10,
+      "admis": 18,
+      "admisesF": 2
+     },
+     {
+      "annee": "2022-2023",
+      "inscrits": 23,
+      "inscritesF": 8,
+      "admis": 10,
+      "admisesF": 3
+     },
+     {
+      "annee": "2023-2024",
+      "inscrits": 32,
+      "inscritesF": 6,
+      "admis": 16,
+      "admisesF": 3
+     },
+     {
+      "annee": "2024-2025",
+      "inscrits": 24,
+      "inscritesF": 6,
+      "admis": 22,
+      "admisesF": 6
+     },
+     {
+      "annee": "2025-2026",
+      "inscrits": 29,
+      "inscritesF": 1,
+      "admis": 6,
+      "admisesF": 1
+     }
+    ],
+    "BET": [
+     {
+      "annee": "2021-2022",
+      "inscrits": 34,
+      "inscritesF": 22,
+      "admis": 27,
+      "admisesF": 4
+     },
+     {
+      "annee": "2022-2023",
+      "inscrits": 39,
+      "inscritesF": 9,
+      "admis": 16,
+      "admisesF": 3
+     },
+     {
+      "annee": "2023-2024",
+      "inscrits": 23,
+      "inscritesF": 6,
+      "admis": 3,
+      "admisesF": 1
+     },
+     {
+      "annee": "2024-2025",
+      "inscrits": 30,
+      "inscritesF": 10,
+      "admis": 22,
+      "admisesF": 6
+     },
+     {
+      "annee": "2025-2026",
+      "inscrits": 27,
+      "inscritesF": 6,
+      "admis": 5,
+      "admisesF": 1
+     }
+    ]
+   },
+   "position": null
+  },
+  {
+   "slug": "lycee-professionnel-economie-sociale-et-familiale-8-mars-lpesf-8-mars",
+   "nom": "LYCÉE PROFESSIONNEL ÉCONOMIE SOCIALE ET FAMILIALE 8 MARS (LPESF 8 MARS)",
+   "sigle": "LPESF 8 MARS",
+   "nature": "Public",
+   "agrement": "public",
+   "agrementDetail": null,
+   "conventionnement": null,
+   "departement": "Brazzaville",
+   "arrondissement": 4,
+   "adresse": "1 260 Rue Nko, Plateaux des 15 ans, Arrondissement 4 Moungali",
+   "telephones": [],
+   "email": null,
+   "niveaux": [
+    "LET",
+    "CET"
+   ],
+   "cycles": "Lycée et Collège",
+   "lycee": {
+    "niveaux": "Seconde, Première, Terminale",
+    "series": [
+     "Auxiliaire de vie",
+     "Commercialisation et service en restauration",
+     "Hôtellerie",
+     "Technique d’Habillement"
+    ]
+   },
+   "college": {
+    "niveaux": "1re année, 2e année",
+    "filieres": "Puériculture, Préscolaire, Hôtellerie, Technique d’Habillement"
+   },
+   "source": "Fiche officielle de dénomination",
+   "eleves": {
+    "total": 411,
+    "filles": 377
+   },
+   "enseignants": {
+    "total": 74,
+    "femmes": 50
+   },
+   "administratif": {
+    "total": 82,
+    "femmes": 65
+   },
+   "capacite": null,
+   "infrastructures": {
+    "Salles de classe": 9,
+    "Blocs administratifs": 1,
+    "Réfectoires": 0,
+    "Ateliers": 2,
+    "Laboratoires / Informatique": 0,
+    "Bibliothèques": 0,
+    "Logements": 0,
+    "Chambres froides": 0,
+    "Dortoirs": 0,
+    "Poulaillers": 0,
+    "Bergeries": 0,
+    "Porcheries": 0,
+    "Forages": 0
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": [
+     {
+      "annee": "2021-2022",
+      "inscrits": 327,
+      "inscritesF": null,
+      "admis": 315,
+      "admisesF": null
+     },
+     {
+      "annee": "2022-2023",
+      "inscrits": 272,
+      "inscritesF": null,
+      "admis": 246,
+      "admisesF": null
+     },
+     {
+      "annee": "2023-2024",
+      "inscrits": 591,
+      "inscritesF": null,
+      "admis": 510,
+      "admisesF": null
+     },
+     {
+      "annee": "2024-2025",
+      "inscrits": 563,
+      "inscritesF": null,
+      "admis": 490,
+      "admisesF": null
+     },
+     {
+      "annee": "2025-2026",
+      "inscrits": 370,
+      "inscritesF": null,
+      "admis": 327,
+      "admisesF": null
+     }
+    ]
+   },
+   "position": null
+  },
+  {
+   "slug": "lycee-technique-commercial-5-fevrier-1979-ltcf",
+   "nom": "LYCÉE TECHNIQUE COMMERCIAL 5 FÉVRIER 1979 (LTCF)",
+   "sigle": "LTCF",
+   "nature": "Public",
+   "agrement": "public",
+   "agrementDetail": null,
+   "conventionnement": null,
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "Avenue Galliéni, Mpila, Zone industrielle",
+   "telephones": [],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Seconde, Première, Terminale",
+    "series": [
+     "G1",
+     "G2",
+     "G3",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Fiche officielle de dénomination",
+   "eleves": {
+    "total": 946,
+    "filles": 547
+   },
+   "enseignants": {
+    "total": 87,
+    "femmes": 30
+   },
+   "administratif": {
+    "total": 89,
+    "femmes": 57
+   },
+   "capacite": null,
+   "infrastructures": {
+    "Salles de classe": 17,
+    "Blocs administratifs": 8,
+    "Réfectoires": 0,
+    "Ateliers": 0,
+    "Laboratoires / Informatique": 2,
+    "Bibliothèques": 1,
+    "Logements": 0,
+    "Chambres froides": 0,
+    "Dortoirs": 0,
+    "Poulaillers": 0,
+    "Bergeries": 0,
+    "Porcheries": 0,
+    "Forages": 0
+   },
+   "examens": {
+    "BAC Technique": [
+     {
+      "annee": "2021-2022",
+      "inscrits": 1025,
+      "inscritesF": null,
+      "admis": 159,
+      "admisesF": null
+     },
+     {
+      "annee": "2022-2023",
+      "inscrits": 761,
+      "inscritesF": null,
+      "admis": 139,
+      "admisesF": null
+     },
+     {
+      "annee": "2023-2024",
+      "inscrits": 496,
+      "inscritesF": null,
+      "admis": 140,
+      "admisesF": null
+     },
+     {
+      "annee": "2024-2025",
+      "inscrits": 403,
+      "inscritesF": null,
+      "admis": 118,
+      "admisesF": null
+     },
+     {
+      "annee": "2025-2026",
+      "inscrits": 354,
+      "inscritesF": null,
+      "admis": 138,
+      "admisesF": null
+     }
+    ],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "lycee-technique-commercial-1er-mai-ltcm",
+   "nom": "LYCÉE TECHNIQUE COMMERCIAL 1ER MAI (LTCM)",
+   "sigle": "LTCM",
+   "nature": "Public",
+   "agrement": "public",
+   "agrementDetail": null,
+   "conventionnement": null,
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "Avenue de la Promenade, vers l'Ambassade des USA",
+   "telephones": [],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Seconde, Première, Terminale",
+    "series": [
+     "BG",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2"
+    ]
+   },
+   "college": null,
+   "source": "Fiche officielle de dénomination",
+   "eleves": {
+    "total": 1695,
+    "filles": 1150
+   },
+   "enseignants": {
+    "total": 134,
+    "femmes": 47
+   },
+   "administratif": {
+    "total": 60,
+    "femmes": 41
+   },
+   "capacite": null,
+   "infrastructures": {
+    "Salles de classe": 45,
+    "Blocs administratifs": 14,
+    "Réfectoires": 0,
+    "Ateliers": 0,
+    "Laboratoires / Informatique": 4,
+    "Bibliothèques": 1,
+    "Logements": 0,
+    "Chambres froides": 0,
+    "Dortoirs": 0,
+    "Poulaillers": 0,
+    "Bergeries": 0,
+    "Porcheries": 0,
+    "Forages": 0
+   },
+   "examens": {
+    "BAC Technique": [
+     {
+      "annee": "2021-2022",
+      "inscrits": 1301,
+      "inscritesF": null,
+      "admis": 524,
+      "admisesF": null
+     },
+     {
+      "annee": "2022-2023",
+      "inscrits": 824,
+      "inscritesF": null,
+      "admis": 333,
+      "admisesF": null
+     },
+     {
+      "annee": "2023-2024",
+      "inscrits": 583,
+      "inscritesF": null,
+      "admis": 221,
+      "admisesF": null
+     },
+     {
+      "annee": "2024-2025",
+      "inscrits": 682,
+      "inscritesF": null,
+      "admis": 301,
+      "admisesF": null
+     },
+     {
+      "annee": "2025-2026",
+      "inscrits": 657,
+      "inscritesF": null,
+      "admis": 287,
+      "admisesF": null
+     }
+    ],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "lycee-technique-industriel-5-fevrier-1979-lti5f",
+   "nom": "LYCÉE TECHNIQUE INDUSTRIEL 5 FÉVRIER 1979 (LTI5F)",
+   "sigle": "LTI5F",
+   "nature": "Public",
+   "agrement": "public",
+   "agrementDetail": null,
+   "conventionnement": null,
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "Avenue Galliéni, Mpila, Zone industrielle",
+   "telephones": [],
+   "email": null,
+   "niveaux": [
+    "LET",
+    "CET"
+   ],
+   "cycles": "Lycée et Collège",
+   "lycee": {
+    "niveaux": "Seconde, Première, Terminale",
+    "series": [
+     "STI",
+     "SF4",
+     "E",
+     "F2",
+     "F3",
+     "F4"
+    ]
+   },
+   "college": {
+    "niveaux": "1re année, 2e année",
+    "filieres": "Maçonnerie, Électricité industrielle, Métaux en feuilles"
+   },
+   "source": "Fiche officielle de dénomination",
+   "eleves": {
+    "total": 812,
+    "filles": 94
+   },
+   "enseignants": {
+    "total": 89,
+    "femmes": 15
+   },
+   "administratif": {
+    "total": 61,
+    "femmes": 29
+   },
+   "capacite": null,
+   "infrastructures": {
+    "Salles de classe": 15,
+    "Blocs administratifs": 12,
+    "Réfectoires": 0,
+    "Ateliers": 4,
+    "Laboratoires / Informatique": 0,
+    "Bibliothèques": 1,
+    "Logements": 0,
+    "Chambres froides": 0,
+    "Dortoirs": 0,
+    "Poulaillers": 0,
+    "Bergeries": 0,
+    "Porcheries": 0,
+    "Forages": 0
+   },
+   "examens": {
+    "BAC Technique": [
+     {
+      "annee": "2021-2022",
+      "inscrits": 624,
+      "inscritesF": null,
+      "admis": 240,
+      "admisesF": null
+     },
+     {
+      "annee": "2022-2023",
+      "inscrits": 592,
+      "inscritesF": null,
+      "admis": 200,
+      "admisesF": null
+     },
+     {
+      "annee": "2023-2024",
+      "inscrits": 123,
+      "inscritesF": null,
+      "admis": 65,
+      "admisesF": null
+     },
+     {
+      "annee": "2024-2025",
+      "inscrits": 157,
+      "inscritesF": null,
+      "admis": 55,
+      "admisesF": null
+     },
+     {
+      "annee": "2025-2026",
+      "inscrits": 195,
+      "inscritesF": null,
+      "admis": 59,
+      "admisesF": null
+     }
+    ],
+    "BET": [
+     {
+      "annee": "2021-2022",
+      "inscrits": 132,
+      "inscritesF": null,
+      "admis": 30,
+      "admisesF": null
+     },
+     {
+      "annee": "2022-2023",
+      "inscrits": 211,
+      "inscritesF": null,
+      "admis": 29,
+      "admisesF": null
+     },
+     {
+      "annee": "2023-2024",
+      "inscrits": 54,
+      "inscritesF": null,
+      "admis": 7,
+      "admisesF": null
+     },
+     {
+      "annee": "2024-2025",
+      "inscrits": 35,
+      "inscritesF": null,
+      "admis": 8,
+      "admisesF": null
+     },
+     {
+      "annee": "2025-2026",
+      "inscrits": 44,
+      "inscritesF": null,
+      "admis": 18,
+      "admisesF": null
+     }
+    ]
+   },
+   "position": null
+  },
+  {
+   "slug": "lycee-technique-commercial-theophile-mbemba",
+   "nom": "LYCÉE TECHNIQUE COMMERCIAL THÉOPHILE MBEMBA",
+   "sigle": null,
+   "nature": "Public",
+   "agrement": "public",
+   "agrementDetail": null,
+   "conventionnement": null,
+   "departement": "Brazzaville",
+   "arrondissement": 2,
+   "adresse": "140 Rue Surcouf, Arrondissement 2 Bacongo",
+   "telephones": [],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Seconde, Première, Terminale",
+    "series": [
+     "G1",
+     "G2",
+     "G3",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Fiche officielle de dénomination",
+   "eleves": {
+    "total": 615,
+    "filles": 402
+   },
+   "enseignants": {
+    "total": 49,
+    "femmes": 15
+   },
+   "administratif": {
+    "total": 45,
+    "femmes": 29
+   },
+   "capacite": null,
+   "infrastructures": {
+    "Salles de classe": 10,
+    "Blocs administratifs": 1,
+    "Réfectoires": 0,
+    "Ateliers": 0,
+    "Laboratoires / Informatique": 1,
+    "Bibliothèques": 1,
+    "Logements": 0,
+    "Chambres froides": 0,
+    "Dortoirs": 0,
+    "Poulaillers": 0,
+    "Bergeries": 0,
+    "Porcheries": 0,
+    "Forages": 1
+   },
+   "examens": {
+    "BAC Technique": [
+     {
+      "annee": "2021-2022",
+      "inscrits": 58,
+      "inscritesF": null,
+      "admis": 23,
+      "admisesF": null
+     },
+     {
+      "annee": "2022-2023",
+      "inscrits": 110,
+      "inscritesF": null,
+      "admis": 32,
+      "admisesF": null
+     },
+     {
+      "annee": "2023-2024",
+      "inscrits": 149,
+      "inscritesF": null,
+      "admis": 43,
+      "admisesF": null
+     },
+     {
+      "annee": "2024-2025",
+      "inscrits": 187,
+      "inscritesF": null,
+      "admis": 66,
+      "admisesF": null
+     },
+     {
+      "annee": "2025-2026",
+      "inscrits": 228,
+      "inscritesF": null,
+      "admis": 108,
+      "admisesF": null
+     }
+    ],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "lycee-technique-industriel-du-1er-mai-ltim",
+   "nom": "LYCÉE TECHNIQUE INDUSTRIEL DU 1ER MAI (LTIM)",
+   "sigle": "LTIM",
+   "nature": "Public",
+   "agrement": "public",
+   "agrementDetail": null,
+   "conventionnement": null,
+   "departement": "Brazzaville",
+   "arrondissement": 2,
+   "adresse": "Avenue de la Promenade n°05, en face du Stade Marchand et de l’INRAP, Arrondissement 02, Bacongo",
+   "telephones": [],
+   "email": null,
+   "niveaux": [
+    "LET",
+    "CET"
+   ],
+   "cycles": "Lycée et Collège",
+   "lycee": {
+    "niveaux": "Seconde, Première, Terminale (Tronc Commun Industriel, Génie Civil, Tronc Commun Informatique)",
+    "series": [
+     "E",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "H3",
+     "H4",
+     "H5"
+    ]
+   },
+   "college": {
+    "niveaux": "1re année, 2e année",
+    "filieres": "Électricité, Mécanique Automobile, Mécanique Générale, Maçonnerie, Plomberie Sanitaire ; 2e année : + Métaux en Feuilles"
+   },
+   "source": "Fiche officielle de dénomination",
+   "eleves": {
+    "total": 2801,
+    "filles": 239
+   },
+   "enseignants": {
+    "total": 164,
+    "femmes": 28
+   },
+   "administratif": {
+    "total": 69,
+    "femmes": 34
+   },
+   "capacite": null,
+   "infrastructures": {
+    "Salles de classe": 40,
+    "Blocs administratifs": 1,
+    "Réfectoires": 0,
+    "Ateliers": 0,
+    "Laboratoires / Informatique": 1,
+    "Bibliothèques": 1,
+    "Logements": 0,
+    "Chambres froides": 0,
+    "Dortoirs": 0,
+    "Poulaillers": 0,
+    "Bergeries": 0,
+    "Porcheries": 0,
+    "Forages": 0
+   },
+   "examens": {
+    "BAC Technique": [
+     {
+      "annee": "2021-2022",
+      "inscrits": 284,
+      "inscritesF": null,
+      "admis": 177,
+      "admisesF": null
+     },
+     {
+      "annee": "2022-2023",
+      "inscrits": 340,
+      "inscritesF": null,
+      "admis": 144,
+      "admisesF": null
+     },
+     {
+      "annee": "2023-2024",
+      "inscrits": 435,
+      "inscritesF": null,
+      "admis": 206,
+      "admisesF": null
+     },
+     {
+      "annee": "2024-2025",
+      "inscrits": 518,
+      "inscritesF": null,
+      "admis": 243,
+      "admisesF": null
+     },
+     {
+      "annee": "2025-2026",
+      "inscrits": 529,
+      "inscritesF": null,
+      "admis": 196,
+      "admisesF": null
+     }
+    ],
+    "BET": [
+     {
+      "annee": "2021-2022",
+      "inscrits": 162,
+      "inscritesF": null,
+      "admis": 53,
+      "admisesF": null
+     },
+     {
+      "annee": "2022-2023",
+      "inscrits": 106,
+      "inscritesF": null,
+      "admis": 31,
+      "admisesF": null
+     },
+     {
+      "annee": "2023-2024",
+      "inscrits": 81,
+      "inscritesF": null,
+      "admis": 24,
+      "admisesF": null
+     },
+     {
+      "annee": "2024-2025",
+      "inscrits": 78,
+      "inscritesF": null,
+      "admis": 8,
+      "admisesF": null
+     },
+     {
+      "annee": "2025-2026",
+      "inscrits": 84,
+      "inscritesF": null,
+      "admis": 47,
+      "admisesF": null
+     }
+    ]
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-le-cogito-pere-bouka",
+   "nom": "COMPLEXE SCOLAIRE LE COGITO PERE BOUKA",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Provisoire",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "N° 01 rue Jean Paul IBARA, Kintélé, arrêt pharmacie",
+   "telephones": [
+    "06 963 08 38"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°01",
+   "eleves": {
+    "total": 62,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 37,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 9,
+    "femmes": null
+   },
+   "capacite": 520,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "groupe-scolaire-remo",
+   "nom": "GROUPE SCOLAIRE REMO",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "10-110 Av Maréchal Lyautey",
+   "telephones": [
+    "05 551 90 25",
+    "06 951 19 70"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°02",
+   "eleves": {
+    "total": 43,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 10,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 6,
+    "femmes": null
+   },
+   "capacite": 400,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-fred-francis",
+   "nom": "COMPLEXE SCOLAIRE FRED FRANCIS",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "non_renseigne",
+   "agrementDetail": "Non renseigné",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "14 rue Mokekembe, Ngamakosso",
+   "telephones": [
+    "06 812 35 93",
+    "06 885 87 85"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°03",
+   "eleves": {
+    "total": 32,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 8,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 4,
+    "femmes": null
+   },
+   "capacite": 300,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "les-services-d-aime-blaise",
+   "nom": "LES SERVICES D’AIMÉ BLAISE",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": 5,
+   "adresse": "56 bis rue Mpangala sur Mboueta, Mbongo, Ouenzé",
+   "telephones": [
+    "06 999 27 27",
+    "06 996 80 01"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "H2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°04",
+   "eleves": {
+    "total": 41,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 3,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 5,
+    "femmes": null
+   },
+   "capacite": 120,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-meli-chanvie-3",
+   "nom": "COMPLEXE SCOLAIRE MELI CHANVIE 3",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": 9,
+   "adresse": "Route nationale n°2, arrêt marché Massengo (Djiri)",
+   "telephones": [
+    "06 702 34 35"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°05",
+   "eleves": {
+    "total": 26,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 20,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 5,
+    "femmes": null
+   },
+   "capacite": 800,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-joseph-perfection-education",
+   "nom": "COMPLEXE SCOLAIRE JOSEPH PERFECTION EDUCATION",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "Terminus Soprogi, Massengo",
+   "telephones": [
+    "06 943 60 51"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG",
+     "G3"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°06",
+   "eleves": {
+    "total": 31,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 18,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 6,
+    "femmes": null
+   },
+   "capacite": 702,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "c-s-saint-flavien",
+   "nom": "C S Saint Flavien",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "98 100 rue École",
+   "telephones": [
+    "06 929 31 97"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°07",
+   "eleves": {
+    "total": 18,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 5,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 6,
+    "femmes": null
+   },
+   "capacite": 200,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "c-s-roi-salomon",
+   "nom": "C S Roi Salomon",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "06 rue Intini, Mikalou",
+   "telephones": [
+    "06 665 86 12",
+    "06 678 94 86"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°08",
+   "eleves": {
+    "total": 16,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 5,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 5,
+    "femmes": null
+   },
+   "capacite": 200,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "c-s-emmanuel-5",
+   "nom": "C S EMMANUEL 5",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "11 rue Okouloubie, Mikalou",
+   "telephones": [
+    "06 428 02 65",
+    "06 802 59 39"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°09",
+   "eleves": {
+    "total": 22,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 6,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 4,
+    "femmes": null
+   },
+   "capacite": 250,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "c-s-gneto",
+   "nom": "C S GNETO",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": 6,
+   "adresse": "66-68 rue Ndolo, Talangaï",
+   "telephones": [
+    "06 474 09 74",
+    "06 661 34 95"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°10",
+   "eleves": {
+    "total": 38,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 6,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 5,
+    "femmes": null
+   },
+   "capacite": 250,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "c-s-imma-ngankou",
+   "nom": "C S IMMA NGANKOU",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "3 5 rue Matouabi, Makabandilou",
+   "telephones": [
+    "05 775 12 01",
+    "06 913 40 13"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°11",
+   "eleves": {
+    "total": 13,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 2,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 4,
+    "femmes": null
+   },
+   "capacite": 50,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "g-s-maflorence",
+   "nom": "G S MAFLORENCE",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "En face du cimetière La Grâce",
+   "telephones": [
+    "06 672 31 01",
+    "06 541 77 98"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°12",
+   "eleves": {
+    "total": 84,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 10,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 5,
+    "femmes": null
+   },
+   "capacite": 400,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "e-p-fondation-boos",
+   "nom": "E P Fondation BOOS",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "En face des cimetières Itatolo",
+   "telephones": [
+    "06 668 58 50"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°13",
+   "eleves": {
+    "total": 18,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 6,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 4,
+    "femmes": null
+   },
+   "capacite": 220,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "ecole-privee-fondation-boos",
+   "nom": "École privée Fondation BOOS",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": 6,
+   "adresse": "48 rue Ossio, Talangaï",
+   "telephones": [
+    "06 657 76 04",
+    "06 668 58 50"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°14",
+   "eleves": {
+    "total": 153,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 8,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 6,
+    "femmes": null
+   },
+   "capacite": 300,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "c-s-excellence-plus",
+   "nom": "C S EXCELLENCE Plus",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "Case 27, cité CNSS",
+   "telephones": [
+    "05 556 35 29",
+    "05 512 85 22"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°15",
+   "eleves": {
+    "total": 39,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 8,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 5,
+    "femmes": null
+   },
+   "capacite": 300,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "c-s-dom-heder-camara",
+   "nom": "C S DOM Heder Camara",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "79 av Bart hélénie, av des AET, en face de l’ENAM",
+   "telephones": [
+    "06 976 26 04"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "G3",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°16",
+   "eleves": {
+    "total": 47,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 15,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 5,
+    "femmes": null
+   },
+   "capacite": 600,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "c-s-victor-hugo",
+   "nom": "C S VICTOR HUGO",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "48 rue Campement",
+   "telephones": [
+    "06 934 18 39"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°17",
+   "eleves": {
+    "total": 65,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 9,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 6,
+    "femmes": null
+   },
+   "capacite": 330,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "g-s-jeunes-soyes-forts",
+   "nom": "G S JEUNES SOYES FORTS",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "en_cours",
+   "agrementDetail": "Candidat",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "Av Don Bosco, Soprogi",
+   "telephones": [
+    "06 986 57 77",
+    "05 621 50 41"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°18",
+   "eleves": {
+    "total": 14,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 5,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 4,
+    "femmes": null
+   },
+   "capacite": 200,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "c-s-pere-constantin",
+   "nom": "C S PERE CONSTANTIN",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Provisoire",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "Av du marché Massengo",
+   "telephones": [
+    "06 900 80 96",
+    "06 986 44 07"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°19",
+   "eleves": {
+    "total": 17,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 2,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 5,
+    "femmes": null
+   },
+   "capacite": 95,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "c-s-la-grace",
+   "nom": "C S La Grâce",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "02 rue Nkouka, Boussoumbou",
+   "telephones": [
+    "06 851 06 89"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°20",
+   "eleves": {
+    "total": 54,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 16,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 4,
+    "femmes": null
+   },
+   "capacite": 650,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "institut-saint-beni",
+   "nom": "Institut Saint Beni",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "186 av de l’Auberge, en face ex Télé Congo",
+   "telephones": [
+    "06 505 94 54",
+    "06 480 03 20"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°21",
+   "eleves": {
+    "total": 150,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 4,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 6,
+    "femmes": null
+   },
+   "capacite": 52,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "c-s-thales-de-milet",
+   "nom": "C S THALES de MILET",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "5 rue Franceville, av de la Paix",
+   "telephones": [
+    "06 658 68 21"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°22",
+   "eleves": {
+    "total": 135,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 3,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 6,
+    "femmes": null
+   },
+   "capacite": 87,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "c-s-la-poudriere",
+   "nom": "C S La POUDRIERE",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "2-4 rue Bouenza (Poudrière)",
+   "telephones": [
+    "06 642 13 18",
+    "06 428 13 89"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "G3",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°23",
+   "eleves": {
+    "total": 60,
+    "filles": 41
+   },
+   "enseignants": {
+    "total": 18,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 6,
+    "femmes": null
+   },
+   "capacite": 720,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "cs-la-dynamique",
+   "nom": "CS LA DYNAMIQUE",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "12 rue Sabie (Casis)",
+   "telephones": [
+    "06 665 42 33"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°24",
+   "eleves": {
+    "total": 46,
+    "filles": 27
+   },
+   "enseignants": {
+    "total": 22,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 8,
+    "femmes": null
+   },
+   "capacite": 900,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "cs-les-elites-de-3d",
+   "nom": "CS LES ELITES DE 3D",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Provisoire",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "77 Avenue Edith-Lucie Bongo, Mpila",
+   "telephones": [
+    "06 990 29 66"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°25",
+   "eleves": {
+    "total": 46,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 11,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 7,
+    "femmes": null
+   },
+   "capacite": 415,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "groupe-scolaire-les-primas",
+   "nom": "GROUPE SCOLAIRE LES PRIMAS",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Provisoire",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "08 rue Maternité",
+   "telephones": [
+    "06 635 11 96"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°26",
+   "eleves": {
+    "total": 21,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 8,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 7,
+    "femmes": null
+   },
+   "capacite": 300,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "ecole-moderne-shalom-school",
+   "nom": "ECOLE MODERNE SHALOM SCHOOL",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Provisoire",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "73 rue Borra, Congo-Chine",
+   "telephones": [
+    "06 562 04 14"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°27",
+   "eleves": {
+    "total": 9,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 2,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 4,
+    "femmes": null
+   },
+   "capacite": 45,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "cs-royal-school",
+   "nom": "CS ROYAL SCHOOL",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "en_cours",
+   "agrementDetail": "Candidat",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "Av Bidounga, case Soprogie",
+   "telephones": [
+    "06 599 03 37"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°28",
+   "eleves": {
+    "total": 22,
+    "filles": 17
+   },
+   "enseignants": {
+    "total": 18,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 8,
+    "femmes": null
+   },
+   "capacite": 700,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "cs-joseph-bikoko",
+   "nom": "CS JOSEPH BIKOKO",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "40 rue Monseigneur",
+   "telephones": [],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°29",
+   "eleves": {
+    "total": 118,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 21,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 8,
+    "femmes": null
+   },
+   "capacite": 847,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "gs-horizon-des-leaders",
+   "nom": "GS Horizon des LEADERS",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "en_cours",
+   "agrementDetail": "Candidat",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "02 rue Olly, arrêt Lycée Thomas Sankara",
+   "telephones": [
+    "06 944 92 96",
+    "06 696 67 70"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°30",
+   "eleves": {
+    "total": 15,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 2,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 4,
+    "femmes": null
+   },
+   "capacite": 60,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "groupe-scolaire-les-etincelles",
+   "nom": "GROUPE SCOLAIRE LES ETINCELLES",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "en_cours",
+   "agrementDetail": "Candidat",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "06 rue Elvis Mondjo",
+   "telephones": [],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°31",
+   "eleves": {
+    "total": 26,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 12,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 6,
+    "femmes": null
+   },
+   "capacite": 85,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "cs-le-berceau-des-eites",
+   "nom": "CS LE BERCEAU DES EITES",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "en_cours",
+   "agrementDetail": "Candidat",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "06 rue Malonga Ma-Whisky",
+   "telephones": [
+    "06 945 06 14",
+    "06 975 25 86"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°32",
+   "eleves": {
+    "total": 23,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 11,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 7,
+    "femmes": null
+   },
+   "capacite": 300,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "c-eiabm-cataractes",
+   "nom": "C EIABM Cataractes",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "en_cours",
+   "agrementDetail": "Candidat",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "06 avenue Maussosso, Mayanga",
+   "telephones": [
+    "06 661 65 82"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°33",
+   "eleves": {
+    "total": 36,
+    "filles": 26
+   },
+   "enseignants": {
+    "total": 15,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 9,
+    "femmes": null
+   },
+   "capacite": 600,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "ecole-africaine-d-excellence",
+   "nom": "ECOLE Africaine d’Excellence",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "en_cours",
+   "agrementDetail": "Candidat",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "70 rue Lampama, avenue Okemba",
+   "telephones": [
+    "06 494 23 77",
+    "05 578 00 72"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°34",
+   "eleves": {
+    "total": 9,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 1,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 4,
+    "femmes": null
+   },
+   "capacite": 30,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "institut-henri-lopes",
+   "nom": "INSTITUT HENRI LOPES",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "44 rue Ngagnia",
+   "telephones": [
+    "066 563 37 37",
+    "05 578 00 72"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°35",
+   "eleves": {
+    "total": 26,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 18,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 6,
+    "femmes": null
+   },
+   "capacite": 600,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-la-releve",
+   "nom": "COMPLEXE SCOLAIRE LA RELEVE",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "115 rue Loukolela",
+   "telephones": [
+    "06 715 67 67",
+    "06 992 32 08"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°36",
+   "eleves": {
+    "total": 92,
+    "filles": 46
+   },
+   "enseignants": {
+    "total": 25,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 11,
+    "femmes": null
+   },
+   "capacite": 1250,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "institut-inspecteur-jean-biyoudi",
+   "nom": "INSTITUT INSPECTEUR JEAN BIYOUDI",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "1407 avenue des Trois Martyrs",
+   "telephones": [
+    "06 854 80 80"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "G3",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°37",
+   "eleves": {
+    "total": 33,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 11,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 7,
+    "femmes": null
+   },
+   "capacite": 300,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-beec-academy",
+   "nom": "COMPLEXE SCOLAIRE BEEC ACADEMY",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "en_cours",
+   "agrementDetail": "Candidat",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "07 rue Bouzala",
+   "telephones": [
+    "06 674 59 16"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G1",
+     "G2",
+     "G3",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°38",
+   "eleves": {
+    "total": 45,
+    "filles": 20
+   },
+   "enseignants": {
+    "total": 10,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 6,
+    "femmes": null
+   },
+   "capacite": 500,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-gustave-flaubert-ii",
+   "nom": "COMPLEXE SCOLAIRE GUSTAVE FLAUBERT II",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Provisoire",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "2-4 rue Léonard Ngambio, La Base ASECNA",
+   "telephones": [
+    "06 664 61 03"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°39",
+   "eleves": {
+    "total": 140,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 18,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 9,
+    "femmes": null
+   },
+   "capacite": 700,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-bilingue-vent-nouveau",
+   "nom": "COMPLEXE SCOLAIRE BILINGUE VENT NOUVEAU",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Provisoire",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "98 rue Bakouele",
+   "telephones": [
+    "06 964 39 57"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°40",
+   "eleves": {
+    "total": 60,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 17,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 5,
+    "femmes": null
+   },
+   "capacite": 300,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "fondation-guyllaume",
+   "nom": "FONDATION GUYLLAUME",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "en_cours",
+   "agrementDetail": "Candidat",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": null,
+   "telephones": [],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°41",
+   "eleves": {
+    "total": 70,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 12,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 12,
+    "femmes": null
+   },
+   "capacite": 900,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-la-foi-du-c-ur",
+   "nom": "COMPLEXE SCOLAIRE LA FOI DU CŒUR",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "en_cours",
+   "agrementDetail": "Candidat",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "Arrêt école Massengo",
+   "telephones": [
+    "06 690 48 67"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°42",
+   "eleves": {
+    "total": 12,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 9,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 4,
+    "femmes": null
+   },
+   "capacite": 350,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-heguel",
+   "nom": "COMPLEXE SCOLAIRE HEGUEL",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "en_cours",
+   "agrementDetail": "Candidat",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "18 rue Aboundzi, Soprogie Domaine",
+   "telephones": [
+    "06 445 43 84"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°43",
+   "eleves": {
+    "total": 28,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 8,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 5,
+    "femmes": null
+   },
+   "capacite": 200,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-william-petty",
+   "nom": "COMPLEXE SCOLAIRE WILLIAM PETTY",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "en_cours",
+   "agrementDetail": "Candidat",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "1 rue Vie Sainte, Makabandilou",
+   "telephones": [],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "G3",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°44",
+   "eleves": {
+    "total": 93,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 15,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 3,
+    "femmes": null
+   },
+   "capacite": 250,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "ecole-privee-galilee",
+   "nom": "ECOLE PRIVEE GALILEE",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "144 avenue de la Mothe",
+   "telephones": [
+    "06 621 20 80"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°45",
+   "eleves": {
+    "total": 18,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 11,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 6,
+    "femmes": null
+   },
+   "capacite": 200,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-camara-laye",
+   "nom": "COMPLEXE SCOLAIRE CAMARA LAYE",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": 4,
+   "adresse": "78-81 rue Lénine, Moungali",
+   "telephones": [
+    "05 521 13 98",
+    "06 662 98 45"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "G3",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°46",
+   "eleves": {
+    "total": 365,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 31,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 6,
+    "femmes": null
+   },
+   "capacite": 1500,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "gustave-flaubert-i",
+   "nom": "GUSTAVE FLAUBERT I",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "2357-20057 avenue Loutassi",
+   "telephones": [
+    "06 662 98 45"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°47",
+   "eleves": {
+    "total": 160,
+    "filles": 82
+   },
+   "enseignants": {
+    "total": 36,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 7,
+    "femmes": null
+   },
+   "capacite": 600,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-l-f",
+   "nom": "COMPLEXE SCOLAIRE L.F",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "en_cours",
+   "agrementDetail": "Candidat",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "Rue Mbongo n°1",
+   "telephones": [
+    "06 640 10 34"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "G3"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°48",
+   "eleves": {
+    "total": 90,
+    "filles": 52
+   },
+   "enseignants": {
+    "total": 12,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 8,
+    "femmes": null
+   },
+   "capacite": 300,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-anne-marie-javouhey",
+   "nom": "COMPLEXE SCOLAIRE ANNE MARIE JAVOUHEY",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "Boulevard Denis Sassou Nguesso",
+   "telephones": [
+    "06 976 26 04"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "G3",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°49",
+   "eleves": {
+    "total": 150,
+    "filles": null
+   },
+   "enseignants": {
+    "total": 31,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 9,
+    "femmes": null
+   },
+   "capacite": 3000,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-ucare-teaching-school",
+   "nom": "COMPLEXE SCOLAIRE UCARE TEACHING SCHOOL",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "en_cours",
+   "agrementDetail": "Candidat",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": 4,
+   "adresse": "88 rue Kimpanzou, Moungali",
+   "telephones": [
+    "06 700 22 88",
+    "06 864 54 25"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "G3",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°50",
+   "eleves": {
+    "total": 104,
+    "filles": 64
+   },
+   "enseignants": {
+    "total": 23,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 7,
+    "femmes": null
+   },
+   "capacite": 350,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-thales-de-milet-i",
+   "nom": "COMPLEXE SCOLAIRE THALES DE MILET I",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "01 rue Ndzitiri, Nkombo, CNRTV (Otina)",
+   "telephones": [
+    "06 603 64 15"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "G3",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°51",
+   "eleves": {
+    "total": 233,
+    "filles": 146
+   },
+   "enseignants": {
+    "total": 27,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 6,
+    "femmes": null
+   },
+   "capacite": 1100,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-thales-de-milet-ii",
+   "nom": "COMPLEXE SCOLAIRE THALES DE MILET II",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "09 rue Léopold Okembi, Kombo Matan",
+   "telephones": [
+    "06 842 72 94"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°52",
+   "eleves": {
+    "total": 180,
+    "filles": 52
+   },
+   "enseignants": {
+    "total": 22,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 7,
+    "femmes": null
+   },
+   "capacite": 500,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-jean-racine",
+   "nom": "COMPLEXE SCOLAIRE JEAN RACINE",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Définitif",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "10 rue Tsongo, Nkombo (CNRTV)",
+   "telephones": [
+    "06 505 67 24"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°53",
+   "eleves": {
+    "total": 50,
+    "filles": 12
+   },
+   "enseignants": {
+    "total": 9,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 7,
+    "femmes": null
+   },
+   "capacite": 536,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-camara-laye-2",
+   "nom": "COMPLEXE SCOLAIRE CAMARA LAYE",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Provisoire",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "84 rue Itoumbi",
+   "telephones": [
+    "06 921 13 98",
+    "05 521 13 98",
+    "06 613 50 04"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°54",
+   "eleves": {
+    "total": 30,
+    "filles": 18
+   },
+   "enseignants": {
+    "total": 12,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 8,
+    "femmes": null
+   },
+   "capacite": 475,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-le-requin",
+   "nom": "COMPLEXE SCOLAIRE LE REQUIN",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "agree",
+   "agrementDetail": "Provisoire",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "03 rue Kalanga, Nkombo",
+   "telephones": [
+    "06 925 56 84"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2",
+     "BG"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°55",
+   "eleves": {
+    "total": 82,
+    "filles": 40
+   },
+   "enseignants": {
+    "total": 16,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 7,
+    "femmes": null
+   },
+   "capacite": 1000,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  },
+  {
+   "slug": "complexe-scolaire-adventiste",
+   "nom": "COMPLEXE SCOLAIRE ADVENTISTE",
+   "sigle": null,
+   "nature": "Privé",
+   "agrement": "en_cours",
+   "agrementDetail": "Candidat",
+   "conventionnement": "Non conventionné",
+   "departement": "Brazzaville",
+   "arrondissement": null,
+   "adresse": "1802 avenue de l’Intendance, Ébina",
+   "telephones": [
+    "05 075 90 63",
+    "06 678 39 81"
+   ],
+   "email": null,
+   "niveaux": [
+    "LET"
+   ],
+   "cycles": "Lycée",
+   "lycee": {
+    "niveaux": "Enseignement technique commercial",
+    "series": [
+     "G2"
+    ]
+   },
+   "college": null,
+   "source": "Répertoire des établissements privés (sept. 2026), n°56",
+   "eleves": {
+    "total": 32,
+    "filles": 18
+   },
+   "enseignants": {
+    "total": 10,
+    "femmes": null
+   },
+   "administratif": {
+    "total": 8,
+    "femmes": null
+   },
+   "capacite": 700,
+   "infrastructures": {
+    "Salles de classe": null,
+    "Blocs administratifs": null,
+    "Réfectoires": null,
+    "Ateliers": null,
+    "Laboratoires / Informatique": null,
+    "Bibliothèques": null,
+    "Logements": null,
+    "Chambres froides": null,
+    "Dortoirs": null,
+    "Poulaillers": null,
+    "Bergeries": null,
+    "Porcheries": null,
+    "Forages": null
+   },
+   "examens": {
+    "BAC Technique": [],
+    "BET": []
+   },
+   "position": null
+  }
+ ]
+}
