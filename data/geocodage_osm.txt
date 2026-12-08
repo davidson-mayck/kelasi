@@ -1,0 +1,44 @@
+lycee-d-enseignement-professionnel-agricole-amilcar-cabral-lepac;-4.31206;15.18377;quartier;8;Madibou
+lycee-d-enseignement-professionnel-alphonse-kintombo-de-mansimou-lepak;-4.31206;15.18377;quartier;8;Madibou
+lycee-professionnel-economie-sociale-et-familiale-8-mars-lpesf-8-mars;-4.25779;15.26061;rue;4;Rue Nko
+lycee-technique-commercial-5-fevrier-1979-ltcf;-4.25641;15.29683;rue;5;Avenue Galliéni
+lycee-technique-commercial-1er-mai-ltcm;-4.29352;15.26201;quartier;2;Bacongo
+lycee-technique-industriel-5-fevrier-1979-lti5f;-4.25641;15.29683;rue;5;Avenue Galliéni
+lycee-technique-commercial-theophile-mbemba;-4.29352;15.26201;quartier;2;Bacongo
+lycee-technique-industriel-du-1er-mai-ltim;-4.29352;15.26201;quartier;2;Bacongo
+complexe-scolaire-le-cogito-pere-bouka;-4.15458;15.32413;quartier;;Kintélé
+complexe-scolaire-fred-francis;-4.16834;15.29508;quartier;9;Ngamakosso
+les-services-d-aime-blaise;-4.23982;15.27315;quartier;5;Mbongo
+complexe-scolaire-meli-chanvie-3;-4.16048;15.27424;quartier;9;Djiri
+complexe-scolaire-joseph-perfection-education;-4.18379;15.27825;quartier;;Massengo
+c-s-roi-salomon;-4.20394;15.26824;quartier;9;Mikalou
+c-s-emmanuel-5;-4.20394;15.26824;quartier;9;Mikalou
+c-s-gneto;-4.22002;15.29019;rue;6;rue Ndolo
+c-s-imma-ngankou;-4.14397;15.29470;quartier;9;Makabandilou
+e-p-fondation-boos;-4.14636;15.27383;quartier;9;cimetières Itatolo
+ecole-privee-fondation-boos;-4.22231;15.29540;quartier;6;Talangaï
+c-s-dom-heder-camara;-4.26949;15.26361;rue;3;Avenue des AET
+c-s-victor-hugo;-4.24186;15.28106;rue;5;rue Campement
+c-s-la-grace;-4.27587;15.23678;rue;1;rue Nkouka
+c-s-thales-de-milet;-4.25308;15.27815;rue;4;rue Franceville
+c-s-la-poudriere;-4.25564;15.23904;rue;4;rue Bouenza
+cs-la-dynamique;-4.19804;15.26226;quartier;9;Casis
+cs-les-elites-de-3d;-4.25761;15.29900;quartier;5;Mpila
+ecole-moderne-shalom-school;-4.15647;15.27183;quartier;9;Congo-Chine
+gs-horizon-des-leaders;-4.20748;15.26335;quartier;9;Lycée Thomas Sankara
+c-eiabm-cataractes;-4.26919;15.19314;quartier;7;Mayanga
+ecole-africaine-d-excellence;-4.21841;15.28132;rue;6;avenue Okemba
+complexe-scolaire-la-releve;-4.22829;15.28450;rue;6;rue Loukolela
+institut-inspecteur-jean-biyoudi;-4.24028;15.29079;rue;5;avenue des Trois Martyrs
+complexe-scolaire-beec-academy;-4.23922;15.28070;rue;5;rue Bouzala
+complexe-scolaire-william-petty;-4.14397;15.29470;quartier;9;Makabandilou
+complexe-scolaire-camara-laye;-4.26087;15.27225;quartier;4;Moungali
+gustave-flaubert-i;-4.25578;15.26234;rue;4;avenue Loutassi
+complexe-scolaire-l-f;-4.29428;15.24551;rue;1;Rue Mbongo
+complexe-scolaire-anne-marie-javouhey;-4.25388;15.26004;rue;4;Boulevard Denis Sassou Nguesso
+complexe-scolaire-ucare-teaching-school;-4.24338;15.26699;quartier;4;Moungali
+complexe-scolaire-thales-de-milet-i;-4.19186;15.24670;quartier;9;Nkombo
+complexe-scolaire-jean-racine;-4.19186;15.24670;quartier;9;Nkombo
+complexe-scolaire-camara-laye-2;-4.23462;15.28770;rue;6;rue Itoumbi
+complexe-scolaire-le-requin;-4.19186;15.24670;quartier;9;Nkombo
+complexe-scolaire-adventiste;-4.23656;15.28608;rue;6;avenue de l'Intendance

@@ -15,8 +15,9 @@ Référence : DSFD-KELASI-CONGO-2026-V3.0 du 13/10/2026. Version du portail : b�
 | Sujet | Situation | Traitement |
 | --- | --- | --- |
 | Source | Feuille *Base_Donnees_Etablissements_Corrigee*, 64 établissements de Brazzaville (8 publics, 56 privés) | Conversion par `scripts/build_data.py` |
-| Coordonnées GPS | Absentes de la feuille ; l'alpha, qui les contenait, renvoie une erreur serveur depuis le 8 décembre | Fichier `data/positions.csv` à compléter. Sans coordonnées, l'établissement reste dans la liste mais pas sur la carte |
-| Arrondissement | Pas de colonne dédiée | Déduit uniquement quand l'adresse le nomme (11 établissements). Jamais deviné à partir d'un nom de rue |
+| Coordonnées GPS | Absentes de la feuille ; l'alpha, qui les contenait, renvoie une erreur serveur depuis le 8 décembre | Géocodage des adresses par OpenStreetMap (Nominatim) le 08/12/2026, avec l'accord du MPTEN pour publier des positions approximatives : 44 établissements placés (18 sur leur rue, 26 au centre de leur quartier ou arrondissement), tous marqués « position approximative ». 20 adresses introuvables restent hors carte. Les établissements placés au même point sont écartés d'environ 70 m pour rester cliquables. Corrections dans `data/positions.csv` |
+| Google Maps | Non utilisé pour les positions | Les conditions de Google Maps Platform interdisent de stocker durablement ses coordonnées dans une autre base. OpenStreetMap (licence ODbL) autorise la réutilisation avec attribution, déjà affichée sur la carte |
+| Arrondissement | Pas de colonne dédiée | Lu dans l'adresse quand elle le nomme (11 établissements), sinon repris du géocodage (31 de plus, signalés « déduit de la position » sur la fiche) |
 | Examens | 5 sessions (2021-2022 à 2025-2026) : BAC technique (lycée) et BET (collège) | Le DSFD demande 10 ans et plus d'examens : affichage de ce qui existe |
 | Doublons possibles | Deux « Complexe scolaire Camara Laye » (78-81 rue Lénine et 84 rue Itoumbi) | Conservés comme deux sites distincts, à confirmer par la DEPETP |
 | Photos, e-mail, horaires, capacité, tarifs, arrêtés d'agrément | Absents de la source | Mention « Non communiqué » ou message d'attente dans l'onglet concerné |

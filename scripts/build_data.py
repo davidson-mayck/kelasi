@@ -89,6 +89,9 @@ try:
                 positions[p["slug"]] = {
                     "lat": float(p["lat"]), "lng": float(p["lng"]),
                     "approx": p.get("approximative", "").strip().lower() in {"1", "oui", "true"},
+                    "precision": (p.get("precision") or "").strip() or None,
+                    "source": (p.get("source") or "").strip() or None,
+                    "_arrondissement": int(p["arrondissement"]) if (p.get("arrondissement") or "").strip().isdigit() else None,
                 }
 except FileNotFoundError:
     pass
@@ -154,6 +157,11 @@ for r in data_rows:
         "examens": {"BAC Technique": exams(r, 38), "BET": exams(r, 68)},
         "position": positions.get(slug),
     }
+    if school["position"]:
+        arr_pos = school["position"].pop("_arrondissement", None)
+        if school["arrondissement"] is None and arr_pos:
+            school["arrondissement"] = arr_pos
+            school["arrondissementDeduit"] = True
     schools.append(school)
 
 json.dump({"source": "Base_Donnees_Etablissements_Corrigee (Google Sheets)", "etablissements": schools},

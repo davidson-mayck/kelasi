@@ -27,7 +27,7 @@ npm run build    # version de production
 Les données publiées sont dans `src/data/etablissements.json`. Ce fichier est généré, il ne se modifie pas à la main.
 
 1. Exporter l'onglet `Données_Établissements` de la feuille *Base_Donnees_Etablissements_Corrigee* au format JSON de l'API Google Sheets dans `data/raw_sheet.json`.
-2. Compléter les coordonnées GPS dans `data/positions.csv` (colonnes `lat` et `lng` en degrés décimaux, `approximative` à `oui` si la position n'est pas issue d'un relevé GPS).
+2. Corriger ou compléter les positions dans `data/positions.csv` : `lat` et `lng` en degrés décimaux, `approximative` à `oui` si la position ne vient pas d'un relevé GPS, `precision` (`rue` ou `quartier`), `arrondissement` (1 à 9) et `source`. Pour une position relevée sur place, vider `approximative` et indiquer la source (par exemple « Relevé GPS DEPETP, 15/12/2026 »).
 3. Lancer `npm run data` (Python 3 requis), vérifier le résumé affiché, puis committer `src/data/etablissements.json`.
 
 Un établissement sans coordonnées reste visible dans la liste et sur sa fiche, mais n'apparaît pas sur la carte.

@@ -29,6 +29,9 @@ export interface Position {
   lat: number;
   lng: number;
   approx: boolean;
+  /** "rue" : placée sur la rue ; "quartier" : au centre du quartier ou de l'arrondissement. */
+  precision?: "rue" | "quartier" | null;
+  source?: string | null;
 }
 
 export interface Etablissement {
@@ -41,6 +44,8 @@ export interface Etablissement {
   conventionnement: string | null;
   departement: string;
   arrondissement: number | null;
+  /** Vrai quand l'arrondissement vient du géocodage et non de l'adresse. */
+  arrondissementDeduit?: boolean;
   adresse: string | null;
   telephones: string[];
   email: string | null;

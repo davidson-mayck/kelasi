@@ -70,7 +70,14 @@ export default async function PageEtablissement({ params }: { params: Promise<Pa
             )}
             <Itineraire position={e.position} adresse={[e.adresse, e.departement, "Congo"].filter(Boolean).join(", ")} />
           </div>
-          {e.position?.approx && <p className="avis">Position approximative : elle sera précisée par un relevé GPS.</p>}
+          {e.position?.approx && (
+            <p className="avis">
+              Position approximative{" "}
+              {e.position.precision === "rue" ? "(placée sur la rue)" : e.position.precision === "quartier" ? "(placée au centre du quartier)" : ""}, à
+              confirmer par un relevé GPS.{e.position.source ? ` Source : ${e.position.source}.` : ""}
+            </p>
+          )}
+          {!e.position && <p className="avis">Cet établissement n&apos;est pas encore placé sur la carte : son adresse n&apos;a pas pu être localisée.</p>}
         </div>
       </header>
       <div className="conteneur section">

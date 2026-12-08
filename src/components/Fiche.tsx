@@ -84,7 +84,10 @@ export default function Fiche({ e, moyennes }: { e: Etablissement; moyennes: Rec
               <h2>Informations administratives</h2>
               <dl>
                 <Ligne k="Adresse" v={e.adresse} />
-                <Ligne k="Arrondissement" v={e.arrondissement ? `${e.arrondissement}. ${ARRONDISSEMENTS_BRAZZAVILLE[e.arrondissement]}` : null} />
+                <Ligne
+                  k="Arrondissement"
+                  v={e.arrondissement ? `${e.arrondissement}. ${ARRONDISSEMENTS_BRAZZAVILLE[e.arrondissement]}${e.arrondissementDeduit ? " (déduit de la position)" : ""}` : null}
+                />
                 <Ligne k="Ville / département" v={e.departement} />
                 <Ligne k="Téléphone" v={e.telephones.length ? e.telephones.join(" / ") : null} />
                 <Ligne k="E-mail" v={e.email} />

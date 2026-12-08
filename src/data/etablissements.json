@@ -98,7 +98,13 @@
     ],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.31146,
+    "lng": 15.18377,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Madibou », 08/12/2026"
+   }
   },
   {
    "slug": "lycee-d-enseignement-professionnel-alphonse-kintombo-de-mansimou-lepak",
@@ -233,7 +239,13 @@
      }
     ]
    },
-   "position": null
+   "position": {
+    "lat": -4.31266,
+    "lng": 15.18377,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Madibou », 08/12/2026"
+   }
   },
   {
    "slug": "lycee-professionnel-economie-sociale-et-familiale-8-mars-lpesf-8-mars",
@@ -335,7 +347,13 @@
      }
     ]
    },
-   "position": null
+   "position": {
+    "lat": -4.25779,
+    "lng": 15.26061,
+    "approx": true,
+    "precision": "rue",
+    "source": "OpenStreetMap (Nominatim), recherche « Rue Nko », 08/12/2026"
+   }
   },
   {
    "slug": "lycee-technique-commercial-5-fevrier-1979-ltcf",
@@ -346,7 +364,7 @@
    "agrementDetail": null,
    "conventionnement": null,
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 5,
    "adresse": "Avenue Galliéni, Mpila, Zone industrielle",
    "telephones": [],
    "email": null,
@@ -433,7 +451,14 @@
     ],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.25581,
+    "lng": 15.29683,
+    "approx": true,
+    "precision": "rue",
+    "source": "OpenStreetMap (Nominatim), recherche « Avenue Galliéni », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "lycee-technique-commercial-1er-mai-ltcm",
@@ -444,7 +469,7 @@
    "agrementDetail": null,
    "conventionnement": null,
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 2,
    "adresse": "Avenue de la Promenade, vers l'Ambassade des USA",
    "telephones": [],
    "email": null,
@@ -533,7 +558,14 @@
     ],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.29292,
+    "lng": 15.26201,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Bacongo », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "lycee-technique-industriel-5-fevrier-1979-lti5f",
@@ -544,7 +576,7 @@
    "agrementDetail": null,
    "conventionnement": null,
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 5,
    "adresse": "Avenue Galliéni, Mpila, Zone industrielle",
    "telephones": [],
    "email": null,
@@ -673,7 +705,14 @@
      }
     ]
    },
-   "position": null
+   "position": {
+    "lat": -4.25701,
+    "lng": 15.29683,
+    "approx": true,
+    "precision": "rue",
+    "source": "OpenStreetMap (Nominatim), recherche « Avenue Galliéni », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "lycee-technique-commercial-theophile-mbemba",
@@ -771,7 +810,13 @@
     ],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.29382,
+    "lng": 15.26253,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Bacongo », 08/12/2026"
+   }
   },
   {
    "slug": "lycee-technique-industriel-du-1er-mai-ltim",
@@ -913,7 +958,13 @@
      }
     ]
    },
-   "position": null
+   "position": {
+    "lat": -4.29382,
+    "lng": 15.26149,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Bacongo », 08/12/2026"
+   }
   },
   {
    "slug": "complexe-scolaire-le-cogito-pere-bouka",
@@ -974,7 +1025,13 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.15458,
+    "lng": 15.32413,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Kintélé », 08/12/2026"
+   }
   },
   {
    "slug": "groupe-scolaire-remo",
@@ -1048,7 +1105,7 @@
    "agrementDetail": "Non renseigné",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 9,
    "adresse": "14 rue Mokekembe, Ngamakosso",
    "telephones": [
     "06 812 35 93",
@@ -1100,7 +1157,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.16834,
+    "lng": 15.29508,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Ngamakosso », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "les-services-d-aime-blaise",
@@ -1164,7 +1228,13 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.23982,
+    "lng": 15.27315,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Mbongo », 08/12/2026"
+   }
   },
   {
    "slug": "complexe-scolaire-meli-chanvie-3",
@@ -1226,7 +1296,13 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.16048,
+    "lng": 15.27424,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Djiri », 08/12/2026"
+   }
   },
   {
    "slug": "complexe-scolaire-joseph-perfection-education",
@@ -1289,7 +1365,13 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.18379,
+    "lng": 15.27825,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Massengo », 08/12/2026"
+   }
   },
   {
    "slug": "c-s-saint-flavien",
@@ -1362,7 +1444,7 @@
    "agrementDetail": "Définitif",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 9,
    "adresse": "06 rue Intini, Mikalou",
    "telephones": [
     "06 665 86 12",
@@ -1413,7 +1495,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.20334,
+    "lng": 15.26824,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Mikalou », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "c-s-emmanuel-5",
@@ -1424,7 +1513,7 @@
    "agrementDetail": "Définitif",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 9,
    "adresse": "11 rue Okouloubie, Mikalou",
    "telephones": [
     "06 428 02 65",
@@ -1476,7 +1565,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.20454,
+    "lng": 15.26824,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Mikalou », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "c-s-gneto",
@@ -1539,7 +1635,13 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.22002,
+    "lng": 15.29019,
+    "approx": true,
+    "precision": "rue",
+    "source": "OpenStreetMap (Nominatim), recherche « rue Ndolo », 08/12/2026"
+   }
   },
   {
    "slug": "c-s-imma-ngankou",
@@ -1550,7 +1652,7 @@
    "agrementDetail": "Définitif",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 9,
    "adresse": "3 5 rue Matouabi, Makabandilou",
    "telephones": [
     "05 775 12 01",
@@ -1601,7 +1703,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.14337,
+    "lng": 15.2947,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Makabandilou », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "g-s-maflorence",
@@ -1675,7 +1784,7 @@
    "agrementDetail": "Définitif",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 9,
    "adresse": "En face des cimetières Itatolo",
    "telephones": [
     "06 668 58 50"
@@ -1726,7 +1835,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.14636,
+    "lng": 15.27383,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « cimetières Itatolo », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "ecole-privee-fondation-boos",
@@ -1788,7 +1904,13 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.22231,
+    "lng": 15.2954,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Talangaï », 08/12/2026"
+   }
   },
   {
    "slug": "c-s-excellence-plus",
@@ -1862,7 +1984,7 @@
    "agrementDetail": "Définitif",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 3,
    "adresse": "79 av Bart hélénie, av des AET, en face de l’ENAM",
    "telephones": [
     "06 976 26 04"
@@ -1914,7 +2036,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.26949,
+    "lng": 15.26361,
+    "approx": true,
+    "precision": "rue",
+    "source": "OpenStreetMap (Nominatim), recherche « Avenue des AET », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "c-s-victor-hugo",
@@ -1925,7 +2054,7 @@
    "agrementDetail": "Définitif",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 5,
    "adresse": "48 rue Campement",
    "telephones": [
     "06 934 18 39"
@@ -1975,7 +2104,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.24186,
+    "lng": 15.28106,
+    "approx": true,
+    "precision": "rue",
+    "source": "OpenStreetMap (Nominatim), recherche « rue Campement », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "g-s-jeunes-soyes-forts",
@@ -2112,7 +2248,7 @@
    "agrementDetail": "Définitif",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 1,
    "adresse": "02 rue Nkouka, Boussoumbou",
    "telephones": [
     "06 851 06 89"
@@ -2162,7 +2298,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.27587,
+    "lng": 15.23678,
+    "approx": true,
+    "precision": "rue",
+    "source": "OpenStreetMap (Nominatim), recherche « rue Nkouka », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "institut-saint-beni",
@@ -2235,7 +2378,7 @@
    "agrementDetail": "Définitif",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 4,
    "adresse": "5 rue Franceville, av de la Paix",
    "telephones": [
     "06 658 68 21"
@@ -2286,7 +2429,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.25308,
+    "lng": 15.27815,
+    "approx": true,
+    "precision": "rue",
+    "source": "OpenStreetMap (Nominatim), recherche « rue Franceville », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "c-s-la-poudriere",
@@ -2297,7 +2447,7 @@
    "agrementDetail": "Définitif",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 4,
    "adresse": "2-4 rue Bouenza (Poudrière)",
    "telephones": [
     "06 642 13 18",
@@ -2350,7 +2500,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.25564,
+    "lng": 15.23904,
+    "approx": true,
+    "precision": "rue",
+    "source": "OpenStreetMap (Nominatim), recherche « rue Bouenza », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "cs-la-dynamique",
@@ -2361,7 +2518,7 @@
    "agrementDetail": "Définitif",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 9,
    "adresse": "12 rue Sabie (Casis)",
    "telephones": [
     "06 665 42 33"
@@ -2412,7 +2569,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.19804,
+    "lng": 15.26226,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Casis », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "cs-les-elites-de-3d",
@@ -2423,7 +2587,7 @@
    "agrementDetail": "Provisoire",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 5,
    "adresse": "77 Avenue Edith-Lucie Bongo, Mpila",
    "telephones": [
     "06 990 29 66"
@@ -2474,7 +2638,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.25761,
+    "lng": 15.299,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Mpila », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "groupe-scolaire-les-primas",
@@ -2546,7 +2717,7 @@
    "agrementDetail": "Provisoire",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 9,
    "adresse": "73 rue Borra, Congo-Chine",
    "telephones": [
     "06 562 04 14"
@@ -2597,7 +2768,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.15647,
+    "lng": 15.27183,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Congo-Chine », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "cs-royal-school",
@@ -2729,7 +2907,7 @@
    "agrementDetail": "Candidat",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 9,
    "adresse": "02 rue Olly, arrêt Lycée Thomas Sankara",
    "telephones": [
     "06 944 92 96",
@@ -2780,7 +2958,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.20748,
+    "lng": 15.26335,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Lycée Thomas Sankara », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "groupe-scolaire-les-etincelles",
@@ -2912,7 +3097,7 @@
    "agrementDetail": "Candidat",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 7,
    "adresse": "06 avenue Maussosso, Mayanga",
    "telephones": [
     "06 661 65 82"
@@ -2963,7 +3148,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.26919,
+    "lng": 15.19314,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Mayanga », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "ecole-africaine-d-excellence",
@@ -2974,7 +3166,7 @@
    "agrementDetail": "Candidat",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 6,
    "adresse": "70 rue Lampama, avenue Okemba",
    "telephones": [
     "06 494 23 77",
@@ -3026,7 +3218,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.21841,
+    "lng": 15.28132,
+    "approx": true,
+    "precision": "rue",
+    "source": "OpenStreetMap (Nominatim), recherche « avenue Okemba », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "institut-henri-lopes",
@@ -3100,7 +3299,7 @@
    "agrementDetail": "Définitif",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 6,
    "adresse": "115 rue Loukolela",
    "telephones": [
     "06 715 67 67",
@@ -3152,7 +3351,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.22829,
+    "lng": 15.2845,
+    "approx": true,
+    "precision": "rue",
+    "source": "OpenStreetMap (Nominatim), recherche « rue Loukolela », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "institut-inspecteur-jean-biyoudi",
@@ -3163,7 +3369,7 @@
    "agrementDetail": "Définitif",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 5,
    "adresse": "1407 avenue des Trois Martyrs",
    "telephones": [
     "06 854 80 80"
@@ -3215,7 +3421,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.24028,
+    "lng": 15.29079,
+    "approx": true,
+    "precision": "rue",
+    "source": "OpenStreetMap (Nominatim), recherche « avenue des Trois Martyrs », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "complexe-scolaire-beec-academy",
@@ -3226,7 +3439,7 @@
    "agrementDetail": "Candidat",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 5,
    "adresse": "07 rue Bouzala",
    "telephones": [
     "06 674 59 16"
@@ -3279,7 +3492,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.23922,
+    "lng": 15.2807,
+    "approx": true,
+    "precision": "rue",
+    "source": "OpenStreetMap (Nominatim), recherche « rue Bouzala », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "complexe-scolaire-gustave-flaubert-ii",
@@ -3598,7 +3818,7 @@
    "agrementDetail": "Candidat",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 9,
    "adresse": "1 rue Vie Sainte, Makabandilou",
    "telephones": [],
    "email": null,
@@ -3648,7 +3868,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.14457,
+    "lng": 15.2947,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Makabandilou », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "ecole-privee-galilee",
@@ -3773,7 +4000,13 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.26087,
+    "lng": 15.27225,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Moungali », 08/12/2026"
+   }
   },
   {
    "slug": "gustave-flaubert-i",
@@ -3784,7 +4017,7 @@
    "agrementDetail": "Définitif",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 4,
    "adresse": "2357-20057 avenue Loutassi",
    "telephones": [
     "06 662 98 45"
@@ -3835,7 +4068,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.25578,
+    "lng": 15.26234,
+    "approx": true,
+    "precision": "rue",
+    "source": "OpenStreetMap (Nominatim), recherche « avenue Loutassi », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "complexe-scolaire-l-f",
@@ -3846,7 +4086,7 @@
    "agrementDetail": "Candidat",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 1,
    "adresse": "Rue Mbongo n°1",
    "telephones": [
     "06 640 10 34"
@@ -3897,7 +4137,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.29428,
+    "lng": 15.24551,
+    "approx": true,
+    "precision": "rue",
+    "source": "OpenStreetMap (Nominatim), recherche « Rue Mbongo », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "complexe-scolaire-anne-marie-javouhey",
@@ -3908,7 +4155,7 @@
    "agrementDetail": "Définitif",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 4,
    "adresse": "Boulevard Denis Sassou Nguesso",
    "telephones": [
     "06 976 26 04"
@@ -3960,7 +4207,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.25388,
+    "lng": 15.26004,
+    "approx": true,
+    "precision": "rue",
+    "source": "OpenStreetMap (Nominatim), recherche « Boulevard Denis Sassou Nguesso », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "complexe-scolaire-ucare-teaching-school",
@@ -4024,7 +4278,13 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.24338,
+    "lng": 15.26699,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Moungali », 08/12/2026"
+   }
   },
   {
    "slug": "complexe-scolaire-thales-de-milet-i",
@@ -4035,7 +4295,7 @@
    "agrementDetail": "Définitif",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 9,
    "adresse": "01 rue Ndzitiri, Nkombo, CNRTV (Otina)",
    "telephones": [
     "06 603 64 15"
@@ -4087,7 +4347,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.19126,
+    "lng": 15.2467,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Nkombo », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "complexe-scolaire-thales-de-milet-ii",
@@ -4160,7 +4427,7 @@
    "agrementDetail": "Définitif",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 9,
    "adresse": "10 rue Tsongo, Nkombo (CNRTV)",
    "telephones": [
     "06 505 67 24"
@@ -4211,7 +4478,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.19216,
+    "lng": 15.24722,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Nkombo », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "complexe-scolaire-camara-laye-2",
@@ -4222,7 +4496,7 @@
    "agrementDetail": "Provisoire",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 6,
    "adresse": "84 rue Itoumbi",
    "telephones": [
     "06 921 13 98",
@@ -4274,7 +4548,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.23462,
+    "lng": 15.2877,
+    "approx": true,
+    "precision": "rue",
+    "source": "OpenStreetMap (Nominatim), recherche « rue Itoumbi », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "complexe-scolaire-le-requin",
@@ -4285,7 +4566,7 @@
    "agrementDetail": "Provisoire",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 9,
    "adresse": "03 rue Kalanga, Nkombo",
    "telephones": [
     "06 925 56 84"
@@ -4336,7 +4617,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.19216,
+    "lng": 15.24618,
+    "approx": true,
+    "precision": "quartier",
+    "source": "OpenStreetMap (Nominatim), recherche « Nkombo », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   },
   {
    "slug": "complexe-scolaire-adventiste",
@@ -4347,7 +4635,7 @@
    "agrementDetail": "Candidat",
    "conventionnement": "Non conventionné",
    "departement": "Brazzaville",
-   "arrondissement": null,
+   "arrondissement": 6,
    "adresse": "1802 avenue de l’Intendance, Ébina",
    "telephones": [
     "05 075 90 63",
@@ -4398,7 +4686,14 @@
     "BAC Technique": [],
     "BET": []
    },
-   "position": null
+   "position": {
+    "lat": -4.23656,
+    "lng": 15.28608,
+    "approx": true,
+    "precision": "rue",
+    "source": "OpenStreetMap (Nominatim), recherche « avenue de l'Intendance », 08/12/2026"
+   },
+   "arrondissementDeduit": true
   }
  ]
 }
