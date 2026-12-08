@@ -91,7 +91,7 @@ export default function Fiche({ e, moyennes }: { e: Etablissement; moyennes: Rec
                 <Ligne k="Ville / département" v={e.departement} />
                 <Ligne k="Téléphone" v={e.telephones.length ? e.telephones.join(" / ") : null} />
                 <Ligne k="E-mail" v={e.email} />
-                <Ligne k="Horaires d'ouverture" v={null} />
+                <Ligne k="Horaires d'ouverture" v={e.horaires ?? null} />
                 <Ligne k="Capacité d'accueil" v={e.capacite ? `${nf(e.capacite)} places` : null} />
                 {e.conventionnement && <Ligne k="Conventionnement" v={e.conventionnement} />}
               </dl>
@@ -188,7 +188,14 @@ function Agrement({ e }: { e: Etablissement }) {
       return (
         <>
           <p className="mention mention--info">Établissement privé agréé{e.agrementDetail ? ` (agrément ${e.agrementDetail.toLowerCase()})` : ""}</p>
-          <p className="discret">Le numéro et la date de l&apos;arrêté ministériel, ainsi que sa copie numérisée, seront ajoutés dès leur transmission.</p>
+          {e.arrete?.numero ? (
+            <dl>
+              <Ligne k="Arrêté n°" v={e.arrete.numero} />
+              <Ligne k="Date de l'arrêté" v={e.arrete.date ? new Date(e.arrete.date).toLocaleDateString("fr-FR") : null} />
+            </dl>
+          ) : (
+            <p className="discret">Le numéro et la date de l&apos;arrêté ministériel, ainsi que sa copie numérisée, seront ajoutés dès leur transmission.</p>
+          )}
         </>
       );
     case "en_cours":

@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { correspond, distanceMetres, formatDistance, indicateurs, moyenneParAnnee, normaliser, taux } from "../src/lib/stats.ts";
+import { correspond, distanceMetres, formatDistance, indicateurs, moyenneParAnnee, normaliser, taux } from "../../src/lib/stats";
 
 const base = {
   sigle: null, nature: "Public", agrement: "public", agrementDetail: null, conventionnement: null,

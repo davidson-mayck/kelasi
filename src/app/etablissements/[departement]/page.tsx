@@ -8,6 +8,8 @@ import { departementDepuisSlug, departementSlug, duDepartement } from "@/lib/dat
 
 type Params = { departement: string };
 
+export const revalidate = 300;
+
 export function generateStaticParams(): Params[] {
   return DEPARTEMENTS.map((d) => ({ departement: departementSlug(d) }));
 }
@@ -20,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
 export default async function PageDepartement({ params }: { params: Promise<Params> }) {
   const d = departementDepuisSlug((await params).departement);
   if (!d) notFound();
-  const liste = duDepartement(d);
+  const liste = await duDepartement(d);
 
   return (
     <section className="conteneur section">

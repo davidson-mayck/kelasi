@@ -37,6 +37,7 @@ export interface Indicateurs {
   enseignants: number;
   enseignantsCouverture: number;
   elevesParEnseignant: number | null;
+  ratioCouverture: number;
   tauxAdmission: number | null;
   admissionCouverture: number;
   anneeAdmission: string | null;
@@ -87,6 +88,7 @@ export function indicateurs(liste: Etablissement[]): Indicateurs {
     enseignants,
     enseignantsCouverture: avecEns.length,
     elevesParEnseignant: ratioEns > 0 ? ratioEleves / ratioEns : null,
+    ratioCouverture: avecRatio.length,
     tauxAdmission: inscrits > 0 ? admis / inscrits : null,
     admissionCouverture: couverture,
     anneeAdmission: annee,

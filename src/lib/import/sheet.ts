@@ -126,7 +126,7 @@ export type ImportResult = { schools: ImportedSchool[]; unreadable: Unreadable[]
 export function parseSheet(values: string[][], positions: Map<string, ImportedPosition>): ImportResult {
   const header = values[1];
   const width = header.length;
-  const rows = values.slice(2).filter((r) => r && (r[0] ?? "").trim()).map((r) => [...r, ...Array(Math.max(0, width - r.length)).fill("")]);
+  const rows: string[][] = values.slice(2).filter((r) => r && (r[0] ?? "").trim()).map((r) => [...r, ...Array<string>(Math.max(0, width - r.length)).fill("")]);
   const infraTypes = header.slice(25, 38).map((h) => h.trim());
   const unreadable: Unreadable[] = [];
   const seen = new Map<string, number>();

@@ -5,25 +5,29 @@ import Fiche from "@/components/Fiche";
 import Itineraire from "@/components/Itineraire";
 import { BadgeStatut } from "@/components/Legende";
 import { ARRONDISSEMENTS_BRAZZAVILLE } from "@/lib/config";
-import { departementSlug, duDepartement, ETABLISSEMENTS, parSlug } from "@/lib/data";
+import { departementSlug, duDepartement, etablissements, parSlug } from "@/lib/data";
 import { moyenneParAnnee } from "@/lib/stats";
 
 type Params = { slug: string };
 
-export function generateStaticParams(): Params[] {
-  return ETABLISSEMENTS.map((e) => ({ slug: e.slug }));
+export const revalidate = 300;
+/** Schools published after the build are rendered on first visit, then cached. */
+export const dynamicParams = true;
+
+export async function generateStaticParams(): Promise<Params[]> {
+  return (await etablissements()).map((e) => ({ slug: e.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
-  const e = parSlug((await params).slug);
+  const e = await parSlug((await params).slug);
   return { title: e ? e.nom : "Établissement", description: e?.adresse ?? undefined };
 }
 
 export default async function PageEtablissement({ params }: { params: Promise<Params> }) {
-  const e = parSlug((await params).slug);
+  const e = await parSlug((await params).slug);
   if (!e) notFound();
 
-  const voisins = duDepartement(e.departement);
+  const voisins = await duDepartement(e.departement);
   const moyennes = Object.fromEntries(Object.keys(e.examens).map((ex) => [ex, moyenneParAnnee(voisins, ex)]));
   const lieu = [
     e.adresse,
@@ -73,7 +77,7 @@ export default async function PageEtablissement({ params }: { params: Promise<Pa
           {e.position?.approx && (
             <p className="avis">
               Position approximative{" "}
-              {e.position.precision === "rue" ? "(placée sur la rue)" : e.position.precision === "quartier" ? "(placée au centre du quartier)" : ""}, à
+              {e.position.precision === "rue" ? "(placée sur la rue)" : e.position.precision === "quartier" ? "(placée au centre du quartier)" : e.position.precision === "manual" ? "(placée à la main sur la carte)" : ""}, à
               confirmer par un relevé GPS.{e.position.source ? ` Source : ${e.position.source}.` : ""}
             </p>
           )}

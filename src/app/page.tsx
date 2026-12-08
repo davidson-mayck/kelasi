@@ -3,12 +3,16 @@ import CarteClient from "@/components/CarteClient";
 import Legende from "@/components/Legende";
 import AvisPositions from "@/components/AvisPositions";
 import { CENTRE_BRAZZAVILLE, DEPARTEMENTS, STATUTS } from "@/lib/config";
-import { departementSlug, duDepartement, ETABLISSEMENTS, nf, pct } from "@/lib/data";
+import { departementSlug, etablissements, nf, pct } from "@/lib/data";
 import { versPoints } from "@/lib/points";
 import { indicateurs } from "@/lib/stats";
 import type { Agrement } from "@/lib/types";
 
-export default function Accueil() {
+/** Static, refreshed on every publication (revalidatePath) and at most every 5 minutes as a safety net. */
+export const revalidate = 300;
+
+export default async function Accueil() {
+  const ETABLISSEMENTS = await etablissements();
   const k = indicateurs(ETABLISSEMENTS);
   const points = versPoints(ETABLISSEMENTS);
   const parStatut = (Object.keys(STATUTS) as Agrement[])
@@ -52,7 +56,7 @@ export default function Accueil() {
           <div className="kpi">
             <b>{k.elevesParEnseignant?.toLocaleString("fr-FR", { maximumFractionDigits: 1 }) ?? "n.d."}</b>
             <span>élèves par enseignant</span>
-            <small>{nf(k.enseignants)} enseignants</small>
+            <small>sur {k.ratioCouverture} établissements renseignés</small>
           </div>
           {k.admissionCouverture >= 5 && (
             <div className="kpi">
@@ -88,7 +92,7 @@ export default function Accueil() {
         <h2 className="titre-section">Recherche par département</h2>
         <div className="departements">
           {DEPARTEMENTS.map((d) => {
-            const n = duDepartement(d).length;
+            const n = ETABLISSEMENTS.filter((e) => e.departement === d).length;
             return (
               <Link key={d} href={`/etablissements/${departementSlug(d)}`} className={n ? "departement" : "departement departement--vide"}>
                 <span>{d}</span>
