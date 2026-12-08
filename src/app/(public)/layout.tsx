@@ -8,7 +8,7 @@ export default function PublicLayout({ children }: { children: React.ReactNode }
         <div className="drapeau" aria-hidden />
         <header className="entete">
           <div className="entete__haut conteneur">
-            <Link href="/" className="marque" aria-label="KELASI, accueil">
+            <Link href="/" className="marque">
               <span className="marque__nom">KELASI</span>
               <span className="marque__sous">République du Congo · Cartographie scolaire</span>
             </Link>

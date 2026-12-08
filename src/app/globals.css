@@ -5,7 +5,7 @@
   --surface: #ffffff;
   --trait: #dde3dc;
   --vert: #0f3d2e;
-  --vert-2: #1f8a4c;
+  --vert-2: #187a43; /* buttons and small text: 5.3:1 on white (the "Public" marker keeps #1f8a4c) */
   --accent: #1f5fbf;
   --ok: #1f8a4c;
   --attente: #b86200;
@@ -112,7 +112,7 @@ select { padding: 8px 10px; border: 1px solid var(--trait); border-radius: 8px; 
 .carte-ecole__nom { font-weight: 650; }
 .carte-ecole__adresse { color: var(--encre-2); font-size: 0.9rem; }
 .carte-ecole__meta { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 0.85rem; color: var(--encre-2); align-items: center; }
-.badge { display: inline-flex; align-items: center; gap: 5px; border: 1px solid; border-radius: 99px; padding: 1px 9px; font-size: 0.8rem; font-weight: 600; background: #fff; }
+.badge { display: inline-flex; align-items: center; gap: 5px; border: 1px solid; border-radius: 99px; padding: 1px 9px; font-size: 0.8rem; font-weight: 600; background: #fff; color: var(--encre); }
 .badge--neutre { border-color: var(--trait); color: var(--encre-2); }
 
 /* Fiche */

@@ -18,7 +18,7 @@ export function Pastille({ couleur, forme = "cercle", taille = 14 }: { couleur: 
 export function BadgeStatut({ agrement, detail }: { agrement: Agrement; detail?: string | null }) {
   const s = STATUTS[agrement];
   return (
-    <span className="badge" style={{ borderColor: s.color, color: s.color }}>
+    <span className="badge" style={{ borderColor: s.color }}>
       <Pastille couleur={s.color} taille={10} />
       {s.label}
       {detail && agrement === "agree" ? ` · ${detail.toLowerCase()}` : ""}
