@@ -1,51 +1,114 @@
-# KELASI, portail public (version bêta)
+# KELASI
 
-Portail public de la plateforme nationale KELASI (kelasi.gouv.cg) : carte et annuaire des établissements scolaires du Congo, avec pour chaque établissement son statut, ses effectifs, ses cycles et séries, et ses résultats aux examens d'État.
+KELASI (kelasi.gouv.cg) is the national map and directory of schools in the Republic of Congo. This repository holds the Beta: the public portal and the back-office used by the MPTEN and the three ministries (MEPPSA, METP, MES).
 
-Cette bêta couvre le front-office décrit dans le DSFD KELASI V3 (§2 et §3). Le back-office (§4), les tableaux de bord ministériels (§5) et la double authentification ne font pas partie de cette version. Les écarts avec le DSFD sont listés dans `DECISIONS.md`.
+The functional reference is the DSFD "Plateforme KELASI V3" (13/10/2026). Every departure from it, and every choice it leaves open, is recorded in `DECISIONS.md`. The French user guide for agents and administrators is `docs/guide-utilisateur.md`.
 
-## Contenu
+## What the Beta does
 
-\- Accueil : indicateurs clés avec leur couverture, carte, accès par département;
-\- Établissements : 15 départements, puis vue liste ou vue carte, tri par nom, filtres par statut, type d'enseignement, série et arrondissement, recherche insensible aux accents;
-\- fiche établissement à 5 onglets (Aperçu, Performances, Tarifs et frais, Cycles et séries, Agrément), appel téléphonique direct et bouton Itinéraire vers Google Maps;
-\- Formations et Actualités : pages en place, en attente de données.
+Public portal (no account):
 
-## Lancer le projet
+\- home page with key figures, split by status, map of placed schools and the 15 départements;
 
-Il faut Node.js 20 ou plus récent.
+\- département pages with list and map views, search (case and accent insensitive), sort and filters;
+
+\- school fiche with 5 tabs (Aperçu, Performances, Tarifs et frais, Cycles et séries, Agrément), call buttons, directions and distance;
+
+\- Formations and Actualités pages, waiting for data;
+
+\- contribution forms at `/contribuer/<token>` for citizens, field agents and school representatives.
+
+Back-office at `/admin` (two roles, admin and agent):
+
+\- sign-in with password then a 6-digit code sent by e-mail;
+
+\- dashboard, school table with filters and CSV or Excel export;
+
+\- school editing grouped like the public tabs, with history;
+
+\- position screen (device GPS, OpenStreetMap search, drag or click on the map);
+
+\- validation queue, contribution links with QR codes and validation rules, accounts, audit log.
+
+## Stack
+
+Next.js 15 (App Router), React 19, TypeScript strict, Leaflet 1.9 with react-leaflet 5 and OpenStreetMap tiles, plain CSS. PostgreSQL through Drizzle ORM, migrations in `drizzle/`. Files go to Vercel Blob (local disk in development). E-mail through Resend. Nothing depends on a Vercel-only API apart from the optional Blob storage and the cron entry in `vercel.json`; the app runs on any Node.js host with PostgreSQL.
+
+## Local setup
+
+Requirements: Node.js 20 or later, PostgreSQL 14 or later.
 
 ```bash
 npm install
-npm run dev      # http://localhost:3000
-npm test         # tests des indicateurs
-npm run build    # version de production
 ```
 
-## Mettre à jour les données
+```bash
+cp .env.example .env.local
+```
 
-Les données publiées sont dans `src/data/etablissements.json`. Ce fichier est généré, il ne se modifie pas à la main.
+Edit `.env.local`: set `DATABASE_URL`, a random `APP_SECRET` of at least 32 characters, `INITIAL_ADMIN_EMAIL`, and `MAIL_DRIVER=outbox` (e-mails are then written to the `outbox_emails` table instead of being sent).
 
-1. Exporter l'onglet `Données_Établissements` de la feuille *Base_Donnees_Etablissements_Corrigee* au format JSON de l'API Google Sheets dans `data/raw_sheet.json`.
-2. Corriger ou compléter les positions dans `data/positions.csv` : `lat` et `lng` en degrés décimaux, `approximative` à `oui` si la position ne vient pas d'un relevé GPS, `precision` (`rue` ou `quartier`), `arrondissement` (1 à 9) et `source`. Pour une position relevée sur place, vider `approximative` et indiquer la source (par exemple « Relevé GPS DEPETP, 15/12/2026 »).
-3. Lancer `npm run data` (Python 3 requis), vérifier le résumé affiché, puis committer `src/data/etablissements.json`.
+```bash
+npm run db:migrate
+```
 
-Un établissement sans coordonnées reste visible dans la liste et sur sa fiche, mais n'apparaît pas sur la carte.
+```bash
+npm run db:import
+```
 
-## Déployer sur Vercel
+```bash
+npm run dev
+```
 
-1. Sur vercel.com, choisir *Add New… > Project* puis importer ce dépôt GitHub.
-2. Garder les réglages détectés (Framework : Next.js). Aucune variable d'environnement n'est nécessaire.
-3. Chaque push sur la branche principale redéploie le site ; chaque autre branche reçoit une adresse de prévisualisation.
+Open http://localhost:3000/admin/connexion. Because no account exists yet, the server creates the administrator for `INITIAL_ADMIN_EMAIL` and e-mails a setup link valid 24 hours. With the outbox driver, read it with:
 
-Pour le nom de domaine kelasi.gouv.cg : *Project > Settings > Domains*, puis créer chez le gestionnaire du domaine l'enregistrement DNS indiqué par Vercel.
+```bash
+psql "$DATABASE_URL" -c "select subject, body from outbox_emails order by id desc limit 3"
+```
 
-## Organisation du code
+## Tests
 
-| Chemin | Rôle |
+```bash
+npm test
+```
+
+Unit tests (`tests/unit`): indicators, search, text normalisation, consensus (4 and 5 matching submissions, a far position, a rule change), permissions, the sheet import, input validation, marker spreading.
+
+```bash
+PW_CHROMIUM=/opt/pw-browsers/chromium npm run test:e2e
+```
+
+End-to-end tests (`tests/e2e`, Playwright) recreate the database named in `E2E_DATABASE_URL` (default `kelasi_beta_test`, the script refuses any name without "test"), build the app and run the acceptance criteria in order. `PW_CHROMIUM` is only needed when the Chromium bundled with Playwright is not installed.
+
+## Data import
+
+`npm run db:import` reads `data/raw_sheet.json` (Google Sheets export of the tab Données_Établissements, headers on row 2) and `data/positions.csv` (OpenStreetMap geocoding of 8 December 2026). It prints a report: counts per status, schools without position, unreadable values. The report of the first import is in `docs/import-report.txt`.
+
+The import can be run again. A school is matched on its slug; values that did not change write nothing; a school already edited in the back-office is skipped unless `--overwrite` is passed; a position is only added to a school that has none.
+
+## Deployment on Vercel
+
+1. Create a PostgreSQL database on Neon or Supabase and copy its pooled connection string.
+2. On vercel.com, import the GitHub repository (framework detected: Next.js).
+3. In Project > Settings > Environment Variables, add every variable of `.env.example` with production values: `MAIL_DRIVER=resend` with `RESEND_API_KEY`, a Blob store (Storage > Blob) for `BLOB_READ_WRITE_TOKEN`, a random `CRON_SECRET`.
+4. Run the migrations and the import once against the production database from a workstation: `DATABASE_URL=... npm run db:migrate` then `DATABASE_URL=... npm run db:import`.
+5. Deploy. The main branch goes to production, other branches get preview URLs (give previews their own database).
+6. Open `/admin/connexion` once: the first administrator receives the setup link.
+
+Secrets live only in the Vercel environment variables. `.env.example` lists them without values; `.env*` files are git-ignored.
+
+The build reads the database to generate the school and département pages. After that, every publication revalidates the home page, the lists, the département and the fiche, so a change shows on the portal within seconds without a redeploy. Pages also refresh at most every 5 minutes as a safety net.
+
+## Code map
+
+| Path | Content |
 | --- | --- |
-| `src/app/` | pages (Accueil, Établissements, fiche, Formations, Actualités) |
-| `src/components/` | carte Leaflet, explorateur liste/carte, fiche à onglets, histogramme des examens |
-| `src/lib/stats.ts` | indicateurs, recherche, distances (fonctions pures testées) |
-| `src/lib/config.ts` | départements, codes couleur, ministères et liens « Découvrir » |
-| `scripts/build_data.py` | conversion de la feuille Google Sheets en données du portail |
+| `src/app/(public)` | public portal and contribution pages |
+| `src/app/admin` | back-office pages (`(auth)`: sign-in and activation; `(espace)`: signed-in screens) |
+| `src/app/api` | route handlers: auth, admin actions, contributions, export, cron |
+| `src/db/schema.ts` | Drizzle schema; migrations in `drizzle/` |
+| `src/lib/auth/permissions.ts` | role and département rules |
+| `src/lib/consensus.ts` | consensus engine |
+| `src/lib/server/` | sessions, audit log, schools, contributions, mail, storage, export |
+| `src/lib/import/sheet.ts` | sheet and positions parser |
+| `scripts/` | migrate, import, e2e database preparation |
